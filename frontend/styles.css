@@ -1,0 +1,98 @@
+/* base */
+body {
+  background: #f0f2f5;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+.header {
+  text-align: center;
+  padding: 1em;
+  background: #1877f2;
+  color: #fff;
+}
+.header h1 {
+  margin: 0;
+  font-size: 1.8em;
+}
+.container {
+  max-width: 600px;
+  margin: 2em auto;
+  padding: 0 1em;
+}
+.card {
+  background: #fff;
+  padding: 1.5em;
+  margin-bottom: 1.5em;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.toggle {
+  text-align: center;
+  color: #1877f2;
+  cursor: pointer;
+  margin-top: 0.5em;
+  font-size: 0.9em;
+}
+
+/* forms */
+input, textarea {
+  width: 100%;
+  padding: 0.6em;
+  margin: 0.5em 0;
+  border: 1px solid #ccd0d5;
+  border-radius: 4px;
+  font-size: 1em;
+  box-sizing: border-box;
+}
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #1877f2;
+}
+button {
+  width: 100%;
+  padding: 0.6em;
+  margin-top: 0.5em;
+  background: #1877f2;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 1em;
+  cursor: pointer;
+}
+button:hover {
+  background: #166fe5;
+}
+
+/* logout */
+.logout {
+  width: auto;
+  float: right;
+  background: transparent;
+  color: #1877f2;
+  padding: 0;
+  margin: 0 0 1em 0;
+}
+.logout:hover {
+  text-decoration: underline;
+  background: transparent;
+}
+
+/* feed */
+#feed .feed-item {
+  background: #fff;
+  padding: 1em;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  margin-bottom: 1em;
+}
+.feed-item img {
+  max-width: 100%;
+  margin-top: 0.5em;
+}
+.feed-item small {
+  display: block;
+  margin-top: 0.5em;
+  color: #606770;
+  font-size: 0.85em;
+}
